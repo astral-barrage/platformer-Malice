@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://q1fl3fob6ntu"
+path="res://.godot/imported/rotating_log.obj-367b0bc5f553cae3bcf195b6896b079c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/rotating_log.obj-367b0bc5f553cae3bcf195b6896b079c.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/rotating_log.obj"
+dest_files=["res://.godot/imported/rotating_log.obj-367b0bc5f553cae3bcf195b6896b079c.mesh", "res://.godot/imported/rotating_log.obj-367b0bc5f553cae3bcf195b6896b079c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://donfsb4y4psj2"
+path="res://.godot/imported/cannon.obj-c58220246b91aa0d31129ae8982c5ddf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cannon.obj-c58220246b91aa0d31129ae8982c5ddf.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/cannon.obj"
+dest_files=["res://.godot/imported/cannon.obj-c58220246b91aa0d31129ae8982c5ddf.mesh", "res://.godot/imported/cannon.obj-c58220246b91aa0d31129ae8982c5ddf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

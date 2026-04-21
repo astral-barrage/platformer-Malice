@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://drxaswlhsa6uk"
+path="res://.godot/imported/trail_dirt_straight_1.obj-2d492e72e517432e82f8cf84f2feea9d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/trail_dirt_straight_1.obj-2d492e72e517432e82f8cf84f2feea9d.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/trail_dirt_straight_1.obj"
+dest_files=["res://.godot/imported/trail_dirt_straight_1.obj-2d492e72e517432e82f8cf84f2feea9d.mesh", "res://.godot/imported/trail_dirt_straight_1.obj-2d492e72e517432e82f8cf84f2feea9d.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

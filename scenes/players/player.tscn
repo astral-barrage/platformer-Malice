@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://c6e32ggfuol"]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1_mnro7"]
+[ext_resource type="ArrayMesh" uid="uid://cvbwbut5jgnql" path="res://Assets/3D Leap Land/3D Leap Land/obj/heart.obj" id="1_w6a2g"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_b03ys"]
+
+[node name="player" type="CharacterBody3D"]
+script = ExtResource("1_mnro7")
+
+[node name="Heart" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000868201, 0.957431, 0.00121819)
+mesh = ExtResource("1_w6a2g")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.00713, 0)
+shape = SubResource("CapsuleShape3D_b03ys")

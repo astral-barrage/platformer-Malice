@@ -1,0 +1,40 @@
+[gd_scene load_steps=7 format=3 uid="uid://dh1vvsqtaswa"]
+
+[ext_resource type="PackedScene" uid="uid://c6e32ggfuol" path="res://scenes/players/player.tscn" id="1_6rnjl"]
+[ext_resource type="ArrayMesh" uid="uid://c0mrgou43nwrc" path="res://Assets/3D Leap Land/3D Leap Land/obj/ground_dirt_8.obj" id="2_cjd7s"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_q3fjm"]
+
+[sub_resource type="Sky" id="Sky_4bvg1"]
+sky_material = SubResource("ProceduralSkyMaterial_q3fjm")
+
+[sub_resource type="Environment" id="Environment_3uswi"]
+background_mode = 2
+sky = SubResource("Sky_4bvg1")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwau0"]
+size = Vector3(100, 1, 10)
+
+[node name="level0" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025336, 2.01949, 5.98456)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_3uswi")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.721531, -0.188487, -0.666233, 0.692382, 0.196422, 0.69428, 0, -0.962232, 0.27223, 0, 2.73004, 0)
+
+[node name="player" parent="." instance=ExtResource("1_6rnjl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.67757, 2.9095)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("BoxShape3D_vwau0")
+
+[node name="GroundDirt8" type="MeshInstance3D" parent="StaticBody3D"]
+transform = Transform3D(13, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.452133, 0)
+mesh = ExtResource("2_cjd7s")
+skeleton = NodePath("../..")

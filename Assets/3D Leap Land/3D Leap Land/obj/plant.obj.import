@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://316pmku3cs5h"
+path="res://.godot/imported/plant.obj-04a0b82cd99848409397b40f1d4747fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/plant.obj-04a0b82cd99848409397b40f1d4747fa.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/plant.obj"
+dest_files=["res://.godot/imported/plant.obj-04a0b82cd99848409397b40f1d4747fa.mesh", "res://.godot/imported/plant.obj-04a0b82cd99848409397b40f1d4747fa.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

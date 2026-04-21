@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c86p1a6hfko7q"
+path="res://.godot/imported/dynamite.obj-8dacb1e460f89c4eb7d9d7d29d4a22e7.mesh"
+
+[deps]
+
+files=["res://.godot/imported/dynamite.obj-8dacb1e460f89c4eb7d9d7d29d4a22e7.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/dynamite.obj"
+dest_files=["res://.godot/imported/dynamite.obj-8dacb1e460f89c4eb7d9d7d29d4a22e7.mesh", "res://.godot/imported/dynamite.obj-8dacb1e460f89c4eb7d9d7d29d4a22e7.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

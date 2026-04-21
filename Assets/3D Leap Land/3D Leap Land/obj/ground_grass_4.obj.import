@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dglw3cpnjcs6s"
+path="res://.godot/imported/ground_grass_4.obj-0f31c2226c06d10ddabe6ef6f430522e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ground_grass_4.obj-0f31c2226c06d10ddabe6ef6f430522e.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/ground_grass_4.obj"
+dest_files=["res://.godot/imported/ground_grass_4.obj-0f31c2226c06d10ddabe6ef6f430522e.mesh", "res://.godot/imported/ground_grass_4.obj-0f31c2226c06d10ddabe6ef6f430522e.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

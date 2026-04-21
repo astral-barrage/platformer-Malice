@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://kexhu8uhpmd6"
+path="res://.godot/imported/treasure_chest.obj-4edf641e39e37b60419cd1ff83f9e321.mesh"
+
+[deps]
+
+files=["res://.godot/imported/treasure_chest.obj-4edf641e39e37b60419cd1ff83f9e321.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/treasure_chest.obj"
+dest_files=["res://.godot/imported/treasure_chest.obj-4edf641e39e37b60419cd1ff83f9e321.mesh", "res://.godot/imported/treasure_chest.obj-4edf641e39e37b60419cd1ff83f9e321.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

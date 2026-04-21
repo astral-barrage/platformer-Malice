@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cvbwbut5jgnql"
+path="res://.godot/imported/heart.obj-67fc2b45c5ff9b139a958f0c74e784ce.mesh"
+
+[deps]
+
+files=["res://.godot/imported/heart.obj-67fc2b45c5ff9b139a958f0c74e784ce.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/heart.obj"
+dest_files=["res://.godot/imported/heart.obj-67fc2b45c5ff9b139a958f0c74e784ce.mesh", "res://.godot/imported/heart.obj-67fc2b45c5ff9b139a958f0c74e784ce.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

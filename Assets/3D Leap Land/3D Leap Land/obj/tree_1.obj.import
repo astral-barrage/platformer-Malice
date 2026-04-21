@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dosyj1quxkyu0"
+path="res://.godot/imported/tree_1.obj-7522a6a5d9f5b743984b259b2158c7d1.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree_1.obj-7522a6a5d9f5b743984b259b2158c7d1.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/tree_1.obj"
+dest_files=["res://.godot/imported/tree_1.obj-7522a6a5d9f5b743984b259b2158c7d1.mesh", "res://.godot/imported/tree_1.obj-7522a6a5d9f5b743984b259b2158c7d1.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cn1kpgvfmt1eq"
+path="res://.godot/imported/ladder_1.obj-d4ab48064257ffd0cdbfd507b17cb04f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ladder_1.obj-d4ab48064257ffd0cdbfd507b17cb04f.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/ladder_1.obj"
+dest_files=["res://.godot/imported/ladder_1.obj-d4ab48064257ffd0cdbfd507b17cb04f.mesh", "res://.godot/imported/ladder_1.obj-d4ab48064257ffd0cdbfd507b17cb04f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cvuyldg8q28w7"
+path="res://.godot/imported/ground_wood_2.obj-c6e989dfabafff41532f25fd12f530fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ground_wood_2.obj-c6e989dfabafff41532f25fd12f530fa.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/ground_wood_2.obj"
+dest_files=["res://.godot/imported/ground_wood_2.obj-c6e989dfabafff41532f25fd12f530fa.mesh", "res://.godot/imported/ground_wood_2.obj-c6e989dfabafff41532f25fd12f530fa.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

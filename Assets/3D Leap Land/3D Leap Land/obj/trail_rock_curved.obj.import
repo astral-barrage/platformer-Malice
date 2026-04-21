@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://20xcs75tcwdl"
+path="res://.godot/imported/trail_rock_curved.obj-efe6c49d1fa47f459aa1de5c2f30a314.mesh"
+
+[deps]
+
+files=["res://.godot/imported/trail_rock_curved.obj-efe6c49d1fa47f459aa1de5c2f30a314.mesh"]
+
+source_file="res://Assets/3D Leap Land/3D Leap Land/obj/trail_rock_curved.obj"
+dest_files=["res://.godot/imported/trail_rock_curved.obj-efe6c49d1fa47f459aa1de5c2f30a314.mesh", "res://.godot/imported/trail_rock_curved.obj-efe6c49d1fa47f459aa1de5c2f30a314.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false
